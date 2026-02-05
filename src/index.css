@@ -1,0 +1,217 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 79 45% 89%; /* Light cream #E8F0D7 */
+    --foreground: 86 100% 20%; /* Dark olive green #3A6700 */
+
+    --card: 42 73% 95%; /* Warm cream #FEF4E8 for section cards */
+    --card-foreground: 86 100% 20%; /* Dark olive green */
+    --card-body-foreground: 0 0% 31%; /* Gray #4F4F4F for body text */
+    
+    --card-recipe: 0 0% 100%; /* White #FFFFFF for recipe cards */
+    --card-recipe-border: 0 0% 73%; /* Gray #BABABA for recipe card borders */
+    
+    --badge: 96 52% 80%; /* Light green #D1EDAD */
+    --badge-foreground: 86 73% 16%; /* Dark green #2C440D */
+    --badge-icon: 86 40% 47%; /* Medium green #7DA44B */
+    
+    --missing-text: 0 0% 9%; /* #161616 */
+    --missing-count: 24 100% 37%; /* #BE4500 */
+    --missing-icon: 24 100% 37%; /* #BE4500 */
+    --missing-ingredient-bg: 0 0% 100%; /* #FFFFFF */
+    --missing-ingredient-border: 0 0% 64%; /* #A2A2A2 */
+    --missing-ingredient-text: 0 0% 31%; /* #4E4E4E */
+
+    --popover: 42 38% 93%; /* Cream */
+    --popover-foreground: 86 100% 20%; /* Dark olive green */
+
+    --primary: 86 100% 20%; /* Dark olive green #3A6700 */
+    --primary-foreground: 51 100% 75%; /* Light yellow #FFEA82 */
+
+    --secondary: 51 100% 75%; /* Light yellow #FFEA82 */
+    --secondary-foreground: 86 100% 20%; /* Dark green #3A6700 */
+    
+    --radius-button: 1rem; /* 16px for buttons */
+
+    --muted: 42 38% 93%; /* Cream */
+    --muted-foreground: 86 100% 20%; /* Dark olive green */
+
+    --accent: 44 84% 72%; /* Butter yellow #F4D47C */
+    --accent-foreground: 86 100% 20%; /* Dark olive green */
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 86 30% 70%;
+    --input: 42 38% 93%; /* Cream */
+    --input-foreground: 0 0% 9%; /* Dark text #161616 */
+    --input-placeholder: 0 0% 34%; /* Gray #575757 */
+    --ring: 44 84% 72%; /* Butter yellow */
+
+    --radius: 2rem; /* 32px for section cards */
+    --radius-recipe: 0.75rem; /* 12px for recipe cards */
+
+    /* Custom recipe app colors */
+    --success: 86 57% 76%; /* Light lime */
+    --warning: 44 84% 72%; /* Butter yellow */
+    --info: 210 100% 56%;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(86 100% 20%), hsl(86 100% 28%));
+    --gradient-secondary: linear-gradient(135deg, hsl(86 57% 76%), hsl(79 45% 89%));
+    
+    /* Shadows */
+    --shadow-soft: 0 2px 8px hsl(86 100% 20% / 0.1);
+    --shadow-medium: 0 4px 16px hsl(86 100% 20% / 0.15);
+    --shadow-strong: 0 8px 24px hsl(86 100% 20% / 0.2);
+    
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 86 100% 15%; /* Darker olive green */
+    --foreground: 0 0% 100%; /* White */
+
+    --card: 86 100% 18%; /* Slightly lighter dark green for section cards */
+    --card-foreground: 0 0% 100%; /* White */
+    --card-body-foreground: 0 0% 70%; /* Light gray for dark mode body text */
+    
+    --card-recipe: 86 100% 15%; /* Dark background for recipe cards */
+    --card-recipe-border: 0 0% 40%; /* Lighter border for dark mode */
+    
+    --badge: 86 40% 30%; /* Darker green for dark mode */
+    --badge-foreground: 96 52% 90%; /* Light text for dark mode */
+    --badge-icon: 96 52% 70%; /* Lighter icon for dark mode */
+    
+    --missing-text: 0 0% 90%; /* Light text for dark mode */
+    --missing-count: 24 100% 55%; /* Brighter orange for dark mode */
+    --missing-icon: 24 100% 55%; /* Brighter orange for dark mode */
+    --missing-ingredient-bg: 86 100% 18%; /* Dark background */
+    --missing-ingredient-border: 0 0% 50%; /* Medium gray border */
+    --missing-ingredient-text: 0 0% 75%; /* Light gray text */
+
+    --popover: 86 100% 18%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 86 100% 20%; /* Dark olive green #3A6700 */
+    --primary-foreground: 51 100% 75%; /* Light yellow #FFEA82 */
+
+    --secondary: 51 100% 75%; /* Light yellow #FFEA82 */
+    --secondary-foreground: 86 100% 20%; /* Dark green #3A6700 */
+
+    --muted: 86 100% 22%;
+    --muted-foreground: 0 0% 85%;
+
+    --accent: 44 84% 72%; /* Butter yellow */
+    --accent-foreground: 86 100% 20%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 86 30% 30%;
+    --input: 86 100% 22%;
+    --input-foreground: 0 0% 90%; /* Light text for dark mode */
+    --input-placeholder: 0 0% 60%; /* Gray for dark mode */
+    --ring: 44 84% 72%;
+    
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  /* Typography Hierarchy */
+  body {
+    @apply font-jakarta;
+  }
+
+  h1 {
+    @apply font-lora text-4xl md:text-5xl font-bold tracking-tight;
+  }
+
+  h2 {
+    @apply font-lora text-3xl md:text-4xl font-bold tracking-tight;
+  }
+
+  h3 {
+    @apply font-lora text-2xl md:text-3xl font-semibold tracking-tight;
+  }
+
+  h4 {
+    @apply font-lora text-xl md:text-2xl font-semibold;
+  }
+
+  h5 {
+    @apply font-lora text-lg md:text-xl font-semibold;
+  }
+
+  h6 {
+    @apply font-lora text-base md:text-lg font-semibold;
+  }
+
+  p {
+    @apply font-jakarta text-base leading-relaxed;
+  }
+
+  /* Spacing Scale - 8px grid system */
+  .section-spacing {
+    @apply py-16 md:py-24;
+  }
+
+  .content-spacing {
+    @apply space-y-8 md:space-y-12;
+  }
+
+  .component-spacing {
+    @apply space-y-6 md:space-y-8;
+  }
+
+  .element-spacing {
+    @apply space-y-4 md:space-y-6;
+  }
+}
+
+@layer utilities {
+  .recipe-card-enter {
+    animation: fadeInUp 0.4s ease-out forwards;
+  }
+  
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}

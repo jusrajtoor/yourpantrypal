@@ -1,0 +1,7 @@
+project_id = "innljvirqtkqbkjeosfi"
+
+[functions.search-recipes]
+verify_jwt = false
+
+[functions.scan-ingredients]
+verify_jwt = false
